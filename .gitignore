@@ -1,0 +1,16 @@
+# secrets and environment files
+.env
+*.pem
+
+# dependencies and build output
+node_modules/
+dist/
+
+# logs and OS files
+*.log
+.DS_Store
+
+# terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
